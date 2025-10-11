@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Example</title>
+  <link rel="stylesheet" href="https:                                                                 
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">Bootstrap Example</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="                                                                                                                     
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="            
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="jumbotron">
+    <h1 class="display-4">Hello, world!</h1>
+    <p class="lead">This is a simple Bootstrap example.</p>
+    <hr class="my-4">
+    <p>This example uses Bootstrap's grid system to create a responsive layout.</p>
+    <p class="lead">
+      <a class="btn btn-primary btn-lg" href="                               
+    </p>
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h2>Column 1</h2>
+        <p>This is the first column of content.</p>
+      </div>
+      <div class="col-md-4">
+        <h2>Column 2</h2>
+        <p>This is the second column of content.</p>
+      </div>
+      <div class="col-md
